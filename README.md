@@ -15,7 +15,7 @@ The planner tries to find 45 minutes for a study session. Its calendar call time
 
 ## Run the prototype
 
-These commands are for the prototype source package once it is added to the repository. Use Python 3.10 or newer.
+From the repository root, run these commands with Python 3.10 or newer.
 
 ```sh
 python3 debugger.py check examples/timeout-case.json --baseline

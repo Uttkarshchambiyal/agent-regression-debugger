@@ -1,0 +1,13 @@
+{
+  "checkpoint": {
+    "duration_minutes": 45
+  },
+  "recorded_tool_result": {
+    "status": "error",
+    "reason": "timeout"
+  },
+  "expected": {
+    "status": "unavailable",
+    "reason": "timeout"
+  }
+}

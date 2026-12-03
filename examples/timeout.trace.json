@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "checkpoint": {
+    "duration_minutes": 45
+  },
+  "events": [
+    {
+      "kind": "tool_result",
+      "tool": "calendar",
+      "result": {
+        "status": "error",
+        "reason": "timeout"
+      }
+    },
+    {
+      "kind": "reply",
+      "result": {
+        "status": "no_slot"
+      }
+    }
+  ]
+}
